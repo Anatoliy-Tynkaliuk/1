@@ -1,0 +1,14 @@
+<div class="news-page">
+  <h2>Останні новини футболу</h2>
+
+  <div class="news-container">
+    <div class="news-card" *ngFor="let n of newsList">
+      <img [src]="n.image" alt="news image" class="news-img">
+      <div class="news-content">
+        <h3>{{ n.title }}</h3>
+        <p>{{ n.description }}</p>
+        <button class="details-btn">Детальніше</button>
+      </div>
+    </div>
+  </div>
+</div>

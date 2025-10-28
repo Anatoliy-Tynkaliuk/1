@@ -1,0 +1,16 @@
+<header class="navbar">
+  <div class="nav-left">
+    <span class="logo">Football News</span>
+  </div>
+
+  <nav class="nav-right">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/news" routerLinkActive="active">News</a>
+    <a routerLink="/profile" routerLinkActive="active">Profile</a>
+    <a routerLink="/login" routerLinkActive="active">Login</a>
+  </nav>
+</header>
+
+<main class="content">
+  <router-outlet></router-outlet>
+</main>
